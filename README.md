@@ -1,2 +1,1 @@
 # Deriv-backend
-nmp start
